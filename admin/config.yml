@@ -1,0 +1,58 @@
+backend:
+  name: turbo-github
+  turbo_site_id: YOUR_SITE_ID
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+publish_mode: editorial_workflow
+
+collections:
+  - name: "privacy"
+    label: "Privacy Policy"
+    folder: "content/privacy"
+    create: false
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    fields:
+      - label: "Tiêu đề"
+        name: "title"
+        widget: "string"
+
+      - label: "Ứng dụng"
+        name: "application"
+        widget: "string"
+
+      - label: "Ngày cập nhật"
+        name: "updated"
+        widget: "datetime"
+
+      - label: "Nội dung"
+        name: "body"
+        widget: "markdown"
+
+  - name: "terms"
+    label: "Terms of Service"
+    folder: "content/terms"
+    create: false
+    extension: "md"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    fields:
+      - label: "Tiêu đề"
+        name: "title"
+        widget: "string"
+
+      - label: "Ứng dụng"
+        name: "application"
+        widget: "string"
+
+      - label: "Ngày cập nhật"
+        name: "updated"
+        widget: "datetime"
+
+      - label: "Nội dung"
+        name: "body"
+        widget: "markdown"
