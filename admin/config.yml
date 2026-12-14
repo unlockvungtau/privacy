@@ -1,6 +1,6 @@
 backend:
   name: turbo-github
-  turbo_site_id: YOUR_SITE_ID
+  turbo_site_id: 9d25aa34-8296-47c2-9e44-1cedcee5c3e9
   branch: main
 
 media_folder: "public/uploads"
