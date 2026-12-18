@@ -1,2 +1,249 @@
-Xin chào bạn ghé thăm
-ebook25.pages.dev
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ebook25 develops educational mobile applications and digital resources for learning, discovery, and everyday knowledge.">
+  <meta name="theme-color" content="#0C2D48">
+  <title>Ebook25 | Apps, Knowledge &amp; Digital Resources</title>
+  <style>
+    :root {
+      --navy: #0C2D48;
+      --navy2: #123e5d;
+      --ink: #1e2933;
+      --muted: #647481;
+      --paper: #f3f6f8;
+      --white: #fff;
+      --line: #e2e9ee;
+      --accent: #2d806d;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .hero {
+      color: #fff;
+      background: linear-gradient(135deg, #0C2D48 0%, #123e5d 65%, #1c5b69 100%);
+      padding: 24px 22px 76px;
+    }
+    .wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 20px; padding: 4px 0 52px;
+    }
+    .brand { font-size: 23px; font-weight: 800; letter-spacing: .4px; }
+    .brand span { color: #a9d9ce; }
+    .nav a {
+      text-decoration: none; color: #e2edf3; font-size: 14px; margin-left: 24px;
+    }
+    .nav a:hover { color: #fff; }
+    .hero-copy { max-width: 760px; }
+    .eyebrow {
+      display: inline-block; color: #bce4d9; text-transform: uppercase;
+      letter-spacing: 2px; font-size: 12px; font-weight: 700; margin-bottom: 13px;
+    }
+    h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.12; margin: 0 0 18px; letter-spacing: -1.5px; }
+    .hero-copy p { color: #e0eaf0; font-size: 17px; max-width: 680px; margin: 0; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .button {
+      display: inline-block; text-decoration: none; border-radius: 8px;
+      padding: 11px 18px; font-size: 14px; font-weight: 700;
+      transition: transform .15s ease, background .15s ease;
+    }
+    .button:hover { transform: translateY(-2px); }
+    .button-light { background: #fff; color: var(--navy); }
+    .button-outline { border: 1px solid rgba(255,255,255,.45); color: #fff; }
+    main { padding: 56px 0 68px; }
+    .section-heading { margin-bottom: 24px; }
+    .section-heading h2 { color: var(--navy); font-size: 29px; margin: 0 0 7px; }
+    .section-heading p { color: var(--muted); margin: 0; max-width: 700px; }
+    .about {
+      background: var(--white); border: 1px solid var(--line); border-radius: 14px;
+      padding: 27px 30px; margin-bottom: 48px;
+      box-shadow: 0 6px 22px rgba(12,45,72,.035);
+    }
+    .about h2 { color: var(--navy); margin: 0 0 8px; font-size: 22px; }
+    .about p { color: #53616b; margin: 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      display: flex; flex-direction: column; min-height: 205px;
+      background: #fff; border: 1px solid var(--line); border-radius: 13px;
+      padding: 24px; box-shadow: 0 5px 18px rgba(12,45,72,.035);
+    }
+    .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 13px; }
+    .icon {
+      width: 46px; height: 46px; display: grid; place-items: center;
+      flex: 0 0 46px; border-radius: 12px; background: #eaf3f1;
+      color: var(--accent); font-size: 21px; font-weight: 800;
+    }
+    .card h3 { color: var(--navy); font-size: 18px; line-height: 1.3; margin: 0; }
+    .card p { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+    .card-link {
+      margin-top: auto; display: inline-flex; align-items: center; gap: 7px;
+      width: fit-content; text-decoration: none; color: var(--accent);
+      font-weight: 700; font-size: 14px;
+    }
+    .card-link:hover { text-decoration: underline; }
+    .legal {
+      margin-top: 48px; padding: 25px 28px; border-radius: 13px;
+      background: #eaf1f5; border: 1px solid #dce7ed;
+    }
+    .legal h2 { color: var(--navy); font-size: 21px; margin: 0 0 7px; }
+    .legal p { color: #586975; margin: 0; }
+    .contact {
+      margin-top: 24px; padding: 26px 28px; background: #fff;
+      border: 1px solid var(--line); border-radius: 13px;
+    }
+    .contact h2 { color: var(--navy); font-size: 21px; margin: 0 0 6px; }
+    .contact p { margin: 0; color: var(--muted); }
+    .contact a { color: var(--accent); font-weight: 650; }
+    footer { background: var(--navy); color: #cbd8e1; padding: 22px 0; font-size: 13px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 30px, 1080px); }
+      .nav { padding-bottom: 38px; }
+      .nav-links { display: none; }
+      .hero { padding-bottom: 55px; }
+      .hero-copy p { font-size: 15px; }
+      main { padding: 38px 0 48px; }
+      .cards { grid-template-columns: 1fr; }
+      .about { padding: 22px; margin-bottom: 38px; }
+      .card { min-height: 0; }
+      .section-heading h2 { font-size: 25px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main navigation">
+        <div class="brand">EBOOK<span>25</span></div>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#applications">Applications</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-copy">
+        <div class="eyebrow">Learning · Discovery · Technology</div>
+        <h1>Knowledge for a curious world.</h1>
+        <p>
+          Ebook25 creates educational mobile applications and digital resources
+          that help people explore new subjects, discover useful information,
+          and learn at their own pace.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#applications">Explore our applications</a>
+          <a class="button button-outline" href="#about">About Ebook25</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="about" id="about">
+      <h2>About Ebook25</h2>
+      <p>
+        Ebook25 is an independent app developer focused on creating accessible
+        learning experiences across a variety of topics. Our applications bring
+        together reference information, educational content, and interactive
+        features designed to make learning convenient and engaging.
+      </p>
+    </section>
+
+    <section id="applications">
+      <div class="section-heading">
+        <h2>Our applications</h2>
+        <p>Discover applications developed and published by Ebook25.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">A</div>
+            <h3>Aircraft: Info &amp; Quiz</h3>
+          </div>
+          <p>Explore civilian aircraft, military aircraft, helicopters, aviation facts, and test your knowledge with quizzes.</p>
+          <a class="card-link" href="aircraft/privacy-policy.html">Privacy Policy <span aria-hidden="true">→</span></a>
+          <a class="card-link" href="aircraft/terms-of-service.html">Terms of Service <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">B</div>
+            <h3>All about Birds : Info &amp; Quiz</h3>
+          </div>
+          <p>Learn about bird diversity, species, families, and orders through reference information and educational quizzes.</p>
+          <span class="card-link">Legal document links can be added here</span>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">K</div>
+            <h3>Kho Truyện Audio</h3>
+          </div>
+          <p>Discover and listen to a collection of audio stories across different genres and topics.</p>
+          <span class="card-link">Legal document links can be added here</span>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">P</div>
+            <h3>Phong Thủy Số &amp; Lịch âm</h3>
+          </div>
+          <p>Explore traditional calendar information and reference tools in one convenient application.</p>
+          <span class="card-link">Legal document links can be added here</span>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">L</div>
+            <h3>Lịch Sử Văn Hóa</h3>
+          </div>
+          <p>Explore knowledge and reading resources about history, culture, and heritage.</p>
+          <span class="card-link">Legal document links can be added here</span>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="icon" aria-hidden="true">H</div>
+            <h3>Hành Trình Minh Tuệ</h3>
+          </div>
+          <p>Browse photo collections and information organized around the journey and related activities.</p>
+          <span class="card-link">Legal document links can be added here</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="legal">
+      <h2>Privacy &amp; legal information</h2>
+      <p>
+        Privacy Policies and Terms of Service are provided for individual
+        applications where available. Please open the relevant application
+        document to review its applicable terms and privacy information.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <p>For questions, feedback, or support, contact the developer at
+        <a href="mailto:unlockvungtau@gmail.com">unlockvungtau@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Ebook25. All rights reserved.</span>
+      <span>Educational apps and digital resources.</span>
+    </div>
+  </footer>
+</body>
+</html>
