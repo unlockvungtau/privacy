@@ -1,249 +1,235 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ebook25 develops educational mobile applications and digital resources for learning, discovery, and everyday knowledge.">
-  <meta name="theme-color" content="#0C2D48">
-  <title>Ebook25 | Apps, Knowledge &amp; Digital Resources</title>
-  <style>
-    :root {
-      --navy: #0C2D48;
-      --navy2: #123e5d;
-      --ink: #1e2933;
-      --muted: #647481;
-      --paper: #f3f6f8;
-      --white: #fff;
-      --line: #e2e9ee;
-      --accent: #2d806d;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      color: var(--ink);
-      background: var(--paper);
-      line-height: 1.65;
-    }
-    a { color: inherit; }
-    .hero {
-      color: #fff;
-      background: linear-gradient(135deg, #0C2D48 0%, #123e5d 65%, #1c5b69 100%);
-      padding: 24px 22px 76px;
-    }
-    .wrap { width: min(1080px, 100% - 40px); margin: 0 auto; }
-    .nav {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 20px; padding: 4px 0 52px;
-    }
-    .brand { font-size: 23px; font-weight: 800; letter-spacing: .4px; }
-    .brand span { color: #a9d9ce; }
-    .nav a {
-      text-decoration: none; color: #e2edf3; font-size: 14px; margin-left: 24px;
-    }
-    .nav a:hover { color: #fff; }
-    .hero-copy { max-width: 760px; }
-    .eyebrow {
-      display: inline-block; color: #bce4d9; text-transform: uppercase;
-      letter-spacing: 2px; font-size: 12px; font-weight: 700; margin-bottom: 13px;
-    }
-    h1 { font-size: clamp(36px, 6vw, 58px); line-height: 1.12; margin: 0 0 18px; letter-spacing: -1.5px; }
-    .hero-copy p { color: #e0eaf0; font-size: 17px; max-width: 680px; margin: 0; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-    .button {
-      display: inline-block; text-decoration: none; border-radius: 8px;
-      padding: 11px 18px; font-size: 14px; font-weight: 700;
-      transition: transform .15s ease, background .15s ease;
-    }
-    .button:hover { transform: translateY(-2px); }
-    .button-light { background: #fff; color: var(--navy); }
-    .button-outline { border: 1px solid rgba(255,255,255,.45); color: #fff; }
-    main { padding: 56px 0 68px; }
-    .section-heading { margin-bottom: 24px; }
-    .section-heading h2 { color: var(--navy); font-size: 29px; margin: 0 0 7px; }
-    .section-heading p { color: var(--muted); margin: 0; max-width: 700px; }
-    .about {
-      background: var(--white); border: 1px solid var(--line); border-radius: 14px;
-      padding: 27px 30px; margin-bottom: 48px;
-      box-shadow: 0 6px 22px rgba(12,45,72,.035);
-    }
-    .about h2 { color: var(--navy); margin: 0 0 8px; font-size: 22px; }
-    .about p { color: #53616b; margin: 0; }
-    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    .card {
-      display: flex; flex-direction: column; min-height: 205px;
-      background: #fff; border: 1px solid var(--line); border-radius: 13px;
-      padding: 24px; box-shadow: 0 5px 18px rgba(12,45,72,.035);
-    }
-    .card-top { display: flex; align-items: center; gap: 14px; margin-bottom: 13px; }
-    .icon {
-      width: 46px; height: 46px; display: grid; place-items: center;
-      flex: 0 0 46px; border-radius: 12px; background: #eaf3f1;
-      color: var(--accent); font-size: 21px; font-weight: 800;
-    }
-    .card h3 { color: var(--navy); font-size: 18px; line-height: 1.3; margin: 0; }
-    .card p { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
-    .card-link {
-      margin-top: auto; display: inline-flex; align-items: center; gap: 7px;
-      width: fit-content; text-decoration: none; color: var(--accent);
-      font-weight: 700; font-size: 14px;
-    }
-    .card-link:hover { text-decoration: underline; }
-    .legal {
-      margin-top: 48px; padding: 25px 28px; border-radius: 13px;
-      background: #eaf1f5; border: 1px solid #dce7ed;
-    }
-    .legal h2 { color: var(--navy); font-size: 21px; margin: 0 0 7px; }
-    .legal p { color: #586975; margin: 0; }
-    .contact {
-      margin-top: 24px; padding: 26px 28px; background: #fff;
-      border: 1px solid var(--line); border-radius: 13px;
-    }
-    .contact h2 { color: var(--navy); font-size: 21px; margin: 0 0 6px; }
-    .contact p { margin: 0; color: var(--muted); }
-    .contact a { color: var(--accent); font-weight: 650; }
-    footer { background: var(--navy); color: #cbd8e1; padding: 22px 0; font-size: 13px; }
-    .footer-inner { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
-    @media (max-width: 680px) {
-      .wrap { width: min(100% - 30px, 1080px); }
-      .nav { padding-bottom: 38px; }
-      .nav-links { display: none; }
-      .hero { padding-bottom: 55px; }
-      .hero-copy p { font-size: 15px; }
-      main { padding: 38px 0 48px; }
-      .cards { grid-template-columns: 1fr; }
-      .about { padding: 22px; margin-bottom: 38px; }
-      .card { min-height: 0; }
-      .section-heading h2 { font-size: 25px; }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebook25 Apps — App Portfolio & Showcase</title>
+    <!-- Tailwind CSS CDN (Không cần build) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Inter hiện đại -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        darkbg: '#0b1120',
+                        cardbg: '#131c31',
+                        accentblue: '#00d2ff',
+                        accentgold: '#f59e0b'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #0b1120; color: #f1f5f9; }
+        .glass-nav { background: rgba(11, 17, 32, 0.85); backdrop-filter: blur(12px); }
+        .card-hover:hover { transform: translateY(-4px); border-color: rgba(0, 210, 255, 0.5); box-shadow: 0 12px 30px -10px rgba(0, 210, 255, 0.15); }
+    </style>
 </head>
-<body>
-  <header class="hero">
-    <div class="wrap">
-      <nav class="nav" aria-label="Main navigation">
-        <div class="brand">EBOOK<span>25</span></div>
-        <div class="nav-links">
-          <a href="#about">About</a>
-          <a href="#applications">Applications</a>
-          <a href="#contact">Contact</a>
+<body class="antialiased selection:bg-cyan-500/30 selection:text-cyan-200">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 glass-nav border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5 font-bold text-xl tracking-tight text-white">
+                <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center text-slate-950 font-extrabold text-sm">E25</span>
+                <span>Ebook25<span class="text-cyan-400">.dev</span></span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#apps" class="hover:text-cyan-400 transition">Ứng dụng</a>
+                <a href="#about" class="hover:text-cyan-400 transition">Giới thiệu</a>
+                <a href="#support" class="hover:text-amber-400 transition">Ủng hộ (Donate)</a>
+            </nav>
+            <a href="#support" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:bg-amber-500 hover:text-slate-950 text-sm font-semibold transition">
+                <i data-lucide="coffee" class="w-4 h-4"></i>
+                <span>Ủng hộ</span>
+            </a>
         </div>
-      </nav>
+    </header>
 
-      <div class="hero-copy">
-        <div class="eyebrow">Learning · Discovery · Technology</div>
-        <h1>Knowledge for a curious world.</h1>
-        <p>
-          Ebook25 creates educational mobile applications and digital resources
-          that help people explore new subjects, discover useful information,
-          and learn at their own pace.
-        </p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#applications">Explore our applications</a>
-          <a class="button button-outline" href="#about">About Ebook25</a>
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 sm:px-6 relative overflow-hidden">
+        <!-- Hiệu ứng ánh sáng nền -->
+        <div class="absolute top-20 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-cyan-500/15 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/80 border border-slate-700 text-xs font-medium text-cyan-300 mb-6">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                Indie App Developer Showcase
+            </div>
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight mb-6">
+                Khám phá các ứng dụng được tạo bởi <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-amber-400">Ebook25</span>
+            </h1>
+            <p class="text-slate-400 text-lg sm:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Nơi giới thiệu các ứng dụng di động, tiện ích học tập và trò chơi trắc nghiệm do tôi tự thiết kế và phát triển.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#apps" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 hover:from-cyan-400 hover:to-blue-500 text-white font-semibold shadow-lg shadow-cyan-500/20 transition flex items-center gap-2">
+                    <i data-lucide="layout-grid" class="w-5 h-5"></i>
+                    Xem các ứng dụng
+                </a>
+                <a href="#support" class="px-7 py-3.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold transition flex items-center gap-2">
+                    <i data-lucide="heart" class="w-5 h-5 text-amber-400"></i>
+                    Mời tôi ly cà phê
+                </a>
+            </div>
         </div>
-      </div>
+    </section>
+
+    <!-- Apps Showcase Section -->
+    <section id="apps" class="py-16 px-4 sm:px-6 max-w-6xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-4">
+            <div>
+                <h2 class="text-3xl font-bold text-white mb-2">Ứng dụng nổi bật</h2>
+                <p class="text-slate-400">Các sản phẩm đã phát hành và đang trong quá trình phát triển.</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <!-- APP 1: Aircraft: Info & Quiz -->
+            <div class="bg-cardbg border border-slate-800 rounded-2xl p-6 transition-all duration-300 card-hover flex flex-col">
+                <div class="flex items-start gap-4 mb-5">
+                    <!-- Thay đường dẫn ảnh logo của bạn vào src -->
+                    <img src="aircraft-logo.png" 
+                         onerror="this.src='https://placehold.co/120x120/0f172a/00d2ff?text=AIRCRAFT'" 
+                         alt="Aircraft: Info & Quiz Logo" 
+                         class="w-20 h-20 rounded-2xl object-cover border border-slate-700 shadow-md shrink-0">
+                    <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-md bg-cyan-500/10 text-cyan-400 text-xs font-semibold mb-1.5">Giáo dục / Quiz</span>
+                        <h3 class="text-xl font-bold text-white leading-snug">Aircraft: Info & Quiz</h3>
+                        <p class="text-xs text-slate-400 mt-1">Phiên bản 1.0 • Android / Web</p>
+                    </div>
+                </div>
+                <p class="text-slate-300 text-sm leading-relaxed mb-6 flex-grow">
+                    Khám phá thông tin chi tiết về các dòng máy bay chiến đấu, oanh tạc cơ và thử thách kiến thức hàng không qua hệ thống câu hỏi trắc nghiệm thú vị.
+                </p>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+                    <a href="#" target="_blank" class="flex-1 py-2.5 px-4 rounded-xl bg-cyan-500/15 hover:bg-cyan-500 hover:text-slate-950 text-cyan-400 text-sm font-semibold text-center transition">
+                        Tải / Trải nghiệm
+                    </a>
+                    <button onclick="openModal('aircraft')" class="py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-sm font-medium transition">
+                        Chi tiết
+                    </button>
+                </div>
+            </div>
+
+            <!-- APP 2: Mẫu trống để bạn thêm app tiếp theo -->
+            <div class="bg-cardbg border border-slate-800 rounded-2xl p-6 transition-all duration-300 card-hover flex flex-col">
+                <div class="flex items-start gap-4 mb-5">
+                    <div class="w-20 h-20 rounded-2xl bg-slate-800 border border-slate-700 flex items-center justify-center shrink-0">
+                        <i data-lucide="book-open" class="w-9 h-9 text-amber-400"></i>
+                    </div>
+                    <div>
+                        <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-500/10 text-amber-400 text-xs font-semibold mb-1.5">Sắp ra mắt</span>
+                        <h3 class="text-xl font-bold text-white leading-snug">Tên ứng dụng #2</h3>
+                        <p class="text-xs text-slate-400 mt-1">Đang phát triển</p>
+                    </div>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed mb-6 flex-grow">
+                    Mô tả ngắn gọn về ứng dụng tiếp theo của bạn ở đây. Bạn chỉ cần copy khối code của App #1 để nhân bản thêm không giới hạn.
+                </p>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-800/80">
+                    <span class="flex-1 py-2.5 px-4 rounded-xl bg-slate-800/60 text-slate-500 text-sm font-semibold text-center cursor-not-allowed">
+                        Coming Soon
+                    </span>
+                </div>
+            </div>
+
+            <!-- APP 3: Placeholder -->
+            <div class="bg-cardbg/50 border border-dashed border-slate-700 rounded-2xl p-6 flex flex-col items-center justify-center text-center min-h-[260px]">
+                <div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center mb-3 text-slate-400">
+                    <i data-lucide="plus" class="w-6 h-6"></i>
+                </div>
+                <h3 class="font-semibold text-slate-300 mb-1">Thêm ứng dụng mới</h3>
+                <p class="text-xs text-slate-500 max-w-[200px]">Các dự án mới sẽ được cập nhật tại đây.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Support / Donate Section -->
+    <section id="support" class="py-20 px-4 sm:px-6 max-w-4xl mx-auto">
+        <div class="bg-gradient-to-br from-cardbg to-slate-900 border border-slate-700/80 rounded-3xl p-8 sm:p-12 text-center relative overflow-hidden">
+            <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-6">
+                <i data-lucide="coffee" class="w-7 h-7"></i>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">Ủng hộ nhà phát triển</h2>
+            <p class="text-slate-400 max-w-xl mx-auto mb-8 leading-relaxed">
+                Nếu các ứng dụng của tôi hữu ích với bạn, bạn có thể ủng hộ một ly cà phê để tiếp thêm động lực cho tôi tạo ra nhiều sản phẩm miễn phí chất lượng hơn. (Không bắt buộc)
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <!-- Thay link PayPal.Me của bạn vào đây -->
+                <a href="https://paypal.me/TenCuaBan" target="_blank" rel="noopener" 
+                   class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-[#0070ba] hover:bg-[#005ea6] text-white font-semibold shadow-lg transition">
+                    <i data-lucide="wallet" class="w-5 h-5"></i>
+                    Donate qua PayPal
+                </a>
+                
+                <!-- Thay link Buy Me a Coffee hoặc Ko-fi của bạn -->
+                <a href="https://buymeacoffee.com/TenCuaBan" target="_blank" rel="noopener" 
+                   class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-semibold shadow-lg transition">
+                    <i data-lucide="coffee" class="w-5 h-5"></i>
+                    Buy Me a Coffee
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Footer -->
+    <footer id="about" class="border-t border-slate-800/80 py-10 px-4 sm:px-6 text-center text-slate-500 text-sm">
+        <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© 2026 <strong class="text-slate-300">Ebook25</strong>. All rights reserved.</p>
+            <div class="flex items-center gap-6">
+                <a href="https://github.com/" target="_blank" class="hover:text-cyan-400 transition">GitHub</a>
+                <a href="mailto:emailcua@ban.com" class="hover:text-cyan-400 transition">Liên hệ</a>
+                <a href="#privacy" class="hover:text-cyan-400 transition">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal xem chi tiết App -->
+    <div id="appModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+        <div class="bg-cardbg border border-slate-700 rounded-2xl max-w-lg w-full p-6 relative shadow-2xl">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <h3 id="modalTitle" class="text-2xl font-bold text-white mb-2">Aircraft: Info & Quiz</h3>
+            <p id="modalDesc" class="text-slate-300 text-sm leading-relaxed mb-4">
+                Ứng dụng cung cấp dữ liệu bách khoa về các dòng máy bay quân sự và hàng không trên thế giới, kết hợp chế độ trả lời câu hỏi trắc nghiệm giúp ghi nhớ kiến thức nhanh chóng.
+            </p>
+            <ul class="text-sm text-slate-400 space-y-2 mb-6 list-disc list-inside">
+                <li>Kho dữ liệu hình ảnh và thông số kỹ thuật chi tiết.</li>
+                <li>Hệ thống Quiz nhiều cấp độ thử thách.</li>
+                <li>Giao diện hiện đại, tối ưu cho điện thoại.</li>
+            </ul>
+            <div class="flex justify-end gap-3">
+                <button onclick="closeModal()" class="px-5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-medium">Đóng</button>
+            </div>
+        </div>
     </div>
-  </header>
 
-  <main class="wrap">
-    <section class="about" id="about">
-      <h2>About Ebook25</h2>
-      <p>
-        Ebook25 is an independent app developer focused on creating accessible
-        learning experiences across a variety of topics. Our applications bring
-        together reference information, educational content, and interactive
-        features designed to make learning convenient and engaging.
-      </p>
-    </section>
+    <script>
+        // Khởi tạo icons
+        lucide.createIcons();
 
-    <section id="applications">
-      <div class="section-heading">
-        <h2>Our applications</h2>
-        <p>Discover applications developed and published by Ebook25.</p>
-      </div>
+        function openModal(appId) {
+            const modal = document.getElementById('appModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
 
-      <div class="cards">
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">A</div>
-            <h3>Aircraft: Info &amp; Quiz</h3>
-          </div>
-          <p>Explore civilian aircraft, military aircraft, helicopters, aviation facts, and test your knowledge with quizzes.</p>
-          <a class="card-link" href="aircraft/privacy-policy.html">Privacy Policy <span aria-hidden="true">→</span></a>
-          <a class="card-link" href="aircraft/terms-of-service.html">Terms of Service <span aria-hidden="true">→</span></a>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">B</div>
-            <h3>All about Birds : Info &amp; Quiz</h3>
-          </div>
-          <p>Learn about bird diversity, species, families, and orders through reference information and educational quizzes.</p>
-          <span class="card-link">Legal document links can be added here</span>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">K</div>
-            <h3>Kho Truyện Audio</h3>
-          </div>
-          <p>Discover and listen to a collection of audio stories across different genres and topics.</p>
-          <span class="card-link">Legal document links can be added here</span>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">P</div>
-            <h3>Phong Thủy Số &amp; Lịch âm</h3>
-          </div>
-          <p>Explore traditional calendar information and reference tools in one convenient application.</p>
-          <span class="card-link">Legal document links can be added here</span>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">L</div>
-            <h3>Lịch Sử Văn Hóa</h3>
-          </div>
-          <p>Explore knowledge and reading resources about history, culture, and heritage.</p>
-          <span class="card-link">Legal document links can be added here</span>
-        </article>
-
-        <article class="card">
-          <div class="card-top">
-            <div class="icon" aria-hidden="true">H</div>
-            <h3>Hành Trình Minh Tuệ</h3>
-          </div>
-          <p>Browse photo collections and information organized around the journey and related activities.</p>
-          <span class="card-link">Legal document links can be added here</span>
-        </article>
-      </div>
-    </section>
-
-    <section class="legal">
-      <h2>Privacy &amp; legal information</h2>
-      <p>
-        Privacy Policies and Terms of Service are provided for individual
-        applications where available. Please open the relevant application
-        document to review its applicable terms and privacy information.
-      </p>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Contact</h2>
-      <p>For questions, feedback, or support, contact the developer at
-        <a href="mailto:unlockvungtau@gmail.com">unlockvungtau@gmail.com</a>.
-      </p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-inner">
-      <span>© 2026 Ebook25. All rights reserved.</span>
-      <span>Educational apps and digital resources.</span>
-    </div>
-  </footer>
+        function closeModal() {
+            const modal = document.getElementById('appModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+    </script>
 </body>
 </html>
