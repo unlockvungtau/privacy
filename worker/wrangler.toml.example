@@ -1,0 +1,11 @@
+name = "ebook25-admin-api"
+main = "index.js"
+compatibility_date = "2026-12-26"
+
+[vars]
+GITHUB_OWNER = "unlockvungtau"
+GITHUB_REPO = "privacy"
+GITHUB_BRANCH = "main"
+APPS_JSON_PATH = "data/apps.json"
+# ACCESS_TEAM_DOMAIN = "your-team.cloudflareaccess.com"
+# ACCESS_AUD = "AUD tag của Access application bảo vệ Worker"

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "airlinecodes",
+    "name": "Airline Codes: Lookup & Quiz",
+    "package": "com.airlinecodes.app",
+    "category": "Education",
+    "description": "Explore airline information from around the world with multi-criteria and instant search. Find airlines by name, IATA code, ICAO code, callsign, or country. Browse alphabetically, filter by code prefix or letter, check operational status, and test your knowledge with interactive quizzes.",
+    "features": [
+      "Search by airline name, IATA code, ICAO code, callsign, or country.",
+      "Browse airlines alphabetically and filter by letter or code prefix.",
+      "Explore active, defunct, and suspended airline records.",
+      "Learn and review with interactive quizzes."
+    ],
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.airlinecodes.app",
+    "languages": [
+      "en",
+      "fr",
+      "es",
+      "vi"
+    ],
+    "icon": "assets/airlinecodes/icon.png",
+    "screenshots": [
+      "assets/airlinecodes/screenshot-01.png",
+      "assets/airlinecodes/screenshot-02.png",
+      "assets/airlinecodes/screenshot-03.png"
+    ],
+    "type": "multilingual",
+    "status": "published"
+  },
+  {
+    "id": "aircraft",
+    "name": "Aircraft: Info & Quiz",
+    "package": "com.allaboutairplanes.app",
+    "category": "Education",
+    "description": "Discover the fascinating world of aviation with an educational guide for aviation enthusiasts, students, and curious learners. Explore commercial airliners, general aviation aircraft, military aircraft, helicopters, and specialized aviation platforms. Learn about aircraft design, technical specifications, operational roles, and aviation history.",
+    "features": [
+      "Explore civilian aircraft, military aircraft, helicopters, and more.",
+      "Discover technical specifications and operational roles.",
+      "Learn about aircraft design and historical development.",
+      "Test your aviation knowledge with quizzes."
+    ],
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.allaboutairplanes.app",
+    "languages": [
+      "en",
+      "vi"
+    ],
+    "icon": "assets/aircraft/icon.png",
+    "screenshots": [
+      "assets/aircraft/screenshot-01.png",
+      "assets/aircraft/screenshot-02.png",
+      "assets/aircraft/screenshot-03.png"
+    ],
+    "type": "multilingual",
+    "status": "published"
+  },
+  {
+    "id": "allaboutbirds",
+    "name": "All about Birds: Info & Quiz",
+    "package": "com.allaboutbirds.app",
+    "category": "Education",
+    "description": "Explore bird species from around the world through rich species profiles. Discover common and scientific names, conservation status, habitat, diet, behavior, vocalizations, breeding, lifecycle, measurements, and geographic range. Explore photographs, distribution maps, taxonomy, regional information, bird audio, and interactive quizzes.",
+    "features": [
+      "Detailed profiles with taxonomy and conservation information.",
+      "Explore habitats, diet, behavior, measurements, and distribution.",
+      "Browse photographs, maps, and bird audio.",
+      "Learn with interactive quizzes and favorites."
+    ],
+    "googlePlay": "https://play.google.com/store/apps/details?id=com.allaboutbirds.app",
+    "languages": [
+      "en",
+      "vi"
+    ],
+    "icon": "assets/allaboutbirds/icon.png",
+    "screenshots": [
+      "assets/allaboutbirds/screenshot-01.png",
+      "assets/allaboutbirds/screenshot-02.png",
+      "assets/allaboutbirds/screenshot-03.png"
+    ],
+    "type": "multilingual",
+    "status": "published"
+  }
+]
